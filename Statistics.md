@@ -12,6 +12,7 @@ and the best score for the map you have played on from the database
 and displays it at the end of the game with few more game statistics.
 ***
 Example for the end of the game statistics:
+***
 
 ![](https://github.com/Sniryefet/papi3/blob/master/Pictures/2222.png)
 
