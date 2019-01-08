@@ -12,9 +12,13 @@ and the best score for the map you have played on from the database
 and displays it at the end of the game with few more game statistics.
 ***
 Example for the end of the game statistics:
+
 ![](https://github.com/Sniryefet/papi3/blob/master/Pictures/2222.png)
+
 ***
 Example with the rows sorted by the score:
 ***
+
 ![](https://github.com/Sniryefet/papi3/blob/master/Pictures/66c3d744a76a6f21eb2e33177ee247e73.png)
+
 ***
