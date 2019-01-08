@@ -20,6 +20,6 @@ Example for the end of the game statistics:
 Example with the rows sorted by the score:
 ***
 
-![](https://github.com/Sniryefet/papi3/blob/master/Pictures/66c3d744a76a6f21eb2e33177ee247e73.png)
+![](https://github.com/Sniryefet/papi3/blob/master/Pictures/66c3d74a76a6f21eb2e33177ee247e73.png)
 
 ***
