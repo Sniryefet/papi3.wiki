@@ -1,4 +1,4 @@
-#Algorithm planning 
+# Algorithm planning 
 For the game we had to come up with an algorithm to achieve the highest score as possible in a packman like game.
 We had to take in to consideration few factors like : 
 
