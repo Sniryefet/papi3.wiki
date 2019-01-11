@@ -7,3 +7,4 @@ We had to take in to consideration few factors like :
 * Avoid Ghosts and Boxes since they decrease your score . 
 
 We came up with an idea to make a Graph of the map composed from the packman "Player" , corner of the boxes(Each box add 4 vertices at max to the graph) and a fruits. We ran the well known "Dijkstra" calculating the distances for the fruits the  algorithm Then taking the route for the closest fruit to you. 
+![](https://github.com/Sniryefet/papi3/blob/master/Pictures/algo%20diagram.png)
