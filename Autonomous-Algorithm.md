@@ -2,7 +2,7 @@
 For the game we had to come up with an algorithm to achieve the highest score as possible in a packman like game.
 We had to take in to consideration few factors like : 
 
-* Eating fruit or packman will gain you 1 point.
+* Eating fruits or packmans will gain you 1 point each.
 * Finish eating the fruits before the time is over will gain you 1 point for every second left.
 * Avoid Ghosts and Boxes since they decrease your score . 
 
