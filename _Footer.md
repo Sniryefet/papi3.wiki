@@ -9,3 +9,6 @@
 ***
 ## Our projects' class diagram: 
 ![](https://github.com/Sniryefet/papi3/blob/master/Pictures/all%20diagram.png)
+***
+## Ingame footage example:
+![](https://github.com/Sniryefet/papi3/blob/master/Pictures/ingame%20footage.jpg)
