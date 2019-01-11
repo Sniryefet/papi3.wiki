@@ -1,4 +1,4 @@
-**# Packman game above Ariel University!**
+# **Packman game above Ariel University!**
 ### This repository includes:
 * Maps to play on
 * Manuel game mode
