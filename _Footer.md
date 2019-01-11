@@ -6,3 +6,6 @@
 * Table representing a DataBase with all the games and their statistics.
 * Page 2 contains information about the algorithm we used.
 * Page 3 contains the statistics comparison.
+***
+## Our projects' class diagram: 
+![](https://github.com/Sniryefet/papi3/blob/master/Pictures/all%20diagram.png)
