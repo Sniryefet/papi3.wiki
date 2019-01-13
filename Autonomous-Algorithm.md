@@ -10,5 +10,8 @@ We came up with an idea to make a Graph of the map composed from the packman "Pl
 ***
 Each time we start our algorithm after getting the player to his destination and by that we find out the next destination it needs to reach. After getting its next destination we forward the player towards it.
 ***
-##
+### Algorithm diagram:
 ![](https://github.com/Sniryefet/papi3/blob/master/Pictures/algo%20diagram.png)
+***
+### While running footage:
+![](https://github.com/Sniryefet/papi3/blob/master/Pictures/ingame%20footage.jpg)
